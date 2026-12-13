@@ -6,3 +6,7 @@ verification/
 *.csv
 .env
 .env.*
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+.AI-IGNORE
