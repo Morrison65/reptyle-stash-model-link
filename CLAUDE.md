@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 # Reptyle Stash Model Link
 
-Tampermonkey userscript for desktop Chrome that links model pages of supported sites (one adapter per site; Reptyle so far) to the matching performer in your local [Stash](https://stashapp.cc) (`http://localhost:9999`). Independent of the other userscripts in the docker-stuff workspace; it is set up like `colum-manager` (one dependency-free userscript, no build step).
+Tampermonkey userscript for desktop Chrome that links model pages of supported sites (Reptyle, Adult Time, Brazzers) to the matching performer in your local [Stash](https://stashapp.cc) (`http://localhost:9999`). It is set up like `colum-manager` (one dependency-free userscript, no build step).
+
+**Superseded:** since its v3.0.0, `stash-exists-checker` (sibling folder under `userscripts/`) contains everything this script does as of 8.5.0. The two must not run together (same element ids). Changes go to `stash-exists-checker`; touch this repository only to keep its README pointer or to fix an install that still runs it.
 
 @AGENTS.md
 
